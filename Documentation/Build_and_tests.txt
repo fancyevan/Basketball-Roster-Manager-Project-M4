@@ -1,0 +1,27 @@
+C++17 build and run | Basketball Franchise and Roster Manager
+
+g++ (Debian 14.2.0-19) 14.2.0
+$ g++ -std=c++17 -Wall -Wextra -Wpedantic -Werror *.cpp -o roster
+Build exit: 0 (warnings treated as errors)
+
+PASS  Sort by points; break ties by jersey
+      #3 | Jordan Lee | PG | Points: 22
+      #15 | Sam Cole | C | Points: 22
+      #27 | Alex Reed | PG | Points: 16
+PASS  Replace a starter, update stats, remove and reuse a jersey
+      Jordan Lee is now the starting PG.
+      #3 | Jordan Lee | PG | Points: 30 | Rebounds: 5 | Assists: 9 | Starter
+      PG: Unassigned
+PASS  Reject bad inputs and recover; clear a lineup position
+      That jersey number is already on the roster.
+      That position has no starter assigned.
+PASS  End of input during a player entry
+      Input ended. Program closed.
+PASS  Sort one roster by points, rebounds, then assists; verify tie order
+      Roster sorted by rebounds, highest first.
+      Roster sorted by assists, highest first.
+PASS  Retry an invalid sort choice and keep the roster order when going back
+PASS  End of input at the sort prompt
+
+Roster data structure checks:
+PASS: core invariants, 4,000 randomized operations, all three sort keys, lineup, validation

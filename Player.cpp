@@ -4,6 +4,8 @@
 #include <ostream>
 #include <stdexcept>
 
+// A player must have a recognized position, a jersey number from 0 to 99,
+// and nonnegative totals before the roster can accept the record.
 Player::Player(const std::string& playerName, const std::string& playerPosition,
     int jersey, int playerPoints, int playerRebounds, int playerAssists)
     : TeamMember(playerName), position(playerPosition), jerseyNumber(jersey),
@@ -42,6 +44,17 @@ int Player::GetAssists() const {
     return assists;
 }
 
+// Let the sort request a total without needing to know how a player stores it.
+int Player::GetStat(RosterStat stat) const {
+    switch (stat) {
+    case RosterStat::Points:   return points;
+    case RosterStat::Rebounds: return rebounds;
+    case RosterStat::Assists:  return assists;
+    }
+    throw std::invalid_argument("Unknown roster statistic.");
+}
+
+// Validate all three totals before replacing any of the old values.
 void Player::UpdateStats(int newPoints, int newRebounds, int newAssists) {
     if (newPoints < 0 || newRebounds < 0 || newAssists < 0) {
         throw std::invalid_argument("Statistics cannot be negative.");

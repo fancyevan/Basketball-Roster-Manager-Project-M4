@@ -3,11 +3,13 @@
 #include "Team.h"
 #include <cctype>
 #include <iostream>
+#include <iterator>
 #include <limits>
 #include <sstream>
 #include <string>
 
 namespace {
+    // Reject blank fields and trim pasted spaces before storing names.
     bool ReadText(const std::string& prompt, std::string& value) {
         while (true) {
             std::cout << prompt;
@@ -24,6 +26,7 @@ namespace {
         }
     }
 
+    // Retry until a whole number is in range; return false when input ends.
     bool ReadInt(const std::string& prompt, int minimum, int maximum, int& value) {
         std::string line;
         while (true) {
@@ -46,6 +49,7 @@ namespace {
         }
     }
 
+    // Accept lowercase position codes and store the standard uppercase spelling.
     bool ReadPosition(std::string& position) {
         while (ReadText("Position (PG, SG, SF, PF, C): ", position)) {
             for (char& letter : position) {
@@ -59,6 +63,7 @@ namespace {
         return false;
     }
 
+    // Stop cleanly if input ends partway through a set of statistics.
     bool ReadStats(int& points, int& rebounds, int& assists) {
         const int maximum = std::numeric_limits<int>::max();
         return ReadInt("Points: ", 0, maximum, points) &&
@@ -66,6 +71,7 @@ namespace {
             ReadInt("Assists: ", 0, maximum, assists);
     }
 
+    // Check the jersey first so a duplicate does not prompt for an entire record.
     bool AddPlayer(Team& team) {
         int jersey = 0;
         if (!ReadInt("Jersey number (0-99): ", 0, 99, jersey)) {
@@ -105,6 +111,7 @@ namespace {
         return true;
     }
 
+    // Show the current record before asking for all three replacement totals.
     bool UpdatePlayer(Team& team) {
         int jersey = 0;
         if (!ReadInt("Jersey number to update: ", 0, 99, jersey)) {
@@ -122,7 +129,7 @@ namespace {
             return false;
         }
         if (team.UpdatePlayerStats(jersey, points, rebounds, assists)) {
-            std::cout << "Statistics updated. Sort again if you want points order.\n";
+            std::cout << "Statistics updated. Choose Sort roster to reorder the players.\n";
         }
         return true;
     }
@@ -141,6 +148,7 @@ namespace {
         return true;
     }
 
+    // Find the player by jersey and use the position already stored on their record.
     bool AssignStarter(Team& team) {
         int jersey = 0;
         if (!ReadInt("Jersey number to start: ", 0, 99, jersey)) {
@@ -151,7 +159,6 @@ namespace {
             std::cout << "No player has that jersey number.\n";
             return true;
         }
-        // A player starts at the position stored in the player's record.
         if (team.SetStarter(player->GetPosition(), jersey)) {
             std::cout << player->GetName() << " is now the starting "
                 << player->GetPosition() << ". The previous starter moves to the bench.\n";
@@ -173,6 +180,37 @@ namespace {
         return true;
     }
 
+    // Keep the same three choices for the prompt, the sort, and its confirmation.
+    // Returning to the main menu leaves the current roster order alone.
+    bool SortRoster(Team& team) {
+        struct SortOption {
+            const char* label;
+            RosterStat stat;
+        };
+        const SortOption options[] = {
+            { "points", RosterStat::Points },
+            { "rebounds", RosterStat::Rebounds },
+            { "assists", RosterStat::Assists }
+        };
+        const int count = static_cast<int>(std::size(options));
+        std::cout << "\nSort roster by:\n";
+        for (int i = 0; i < count; ++i) {
+            std::cout << i + 1 << ". " << options[i].label << '\n';
+        }
+        std::cout << "0. Back to main menu\n";
+        int choice = 0;
+        if (!ReadInt("Choose a statistic: ", 0, count, choice)) {
+            return false;
+        }
+        if (choice != 0) {
+            const SortOption& selected = options[choice - 1];
+            team.SortRoster(selected.stat);
+            std::cout << "Roster sorted by " << selected.label << ", highest first.\n";
+            team.DisplayRoster(std::cout);
+        }
+        return true;
+    }
+
     void DisplayMenu() {
         std::cout << "\nBasketball Roster Menu\n"
             << "1. Add a player\n"
@@ -183,11 +221,12 @@ namespace {
             << "6. Assign a starter\n"
             << "7. Clear a starting position\n"
             << "8. Display the starting lineup\n"
-            << "9. Sort roster by points\n"
+            << "9. Sort roster (points, rebounds, or assists)\n"
             << "0. Exit\n";
     }
 }
 
+// Create the team once, then dispatch menu choices until the user exits or input ends.
 int main() {
     std::cout << "Basketball Franchise and Roster Manager\n"
         << "Data is kept for this run only.\n\nCreate your team.\n";
@@ -210,6 +249,7 @@ int main() {
         if (!ReadInt("Choose an option: ", 0, 9, choice)) {
             break;
         }
+        // Input actions signal EOF so the menu can exit without applying a partial change.
         bool inputAvailable = true;
         switch (choice) {
         case 1:
@@ -237,9 +277,7 @@ int main() {
             team.DisplayLineup(std::cout);
             break;
         case 9:
-            team.SortRosterByPoints();
-            std::cout << "Roster sorted by points, highest first.\n";
-            team.DisplayRoster(std::cout);
+            inputAvailable = SortRoster(team);
             break;
         case 0:
             std::cout << "Goodbye.\n";

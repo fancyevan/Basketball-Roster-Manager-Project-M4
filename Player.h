@@ -5,6 +5,8 @@
 
 #include "TeamMember.h"
 
+enum class RosterStat { Points, Rebounds, Assists };
+
 // Inheritance: Player extends TeamMember with a position and statistics.
 class Player : public TeamMember {
 private:
@@ -24,6 +26,7 @@ public:
     int GetPoints() const;
     int GetRebounds() const;
     int GetAssists() const;
+    int GetStat(RosterStat stat) const;
     void UpdateStats(int newPoints, int newRebounds, int newAssists);
     void Display(std::ostream& output) const override;
 };

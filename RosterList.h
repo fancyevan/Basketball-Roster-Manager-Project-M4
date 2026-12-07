@@ -20,8 +20,8 @@ private:
     Node* tail;
     std::size_t size;
 
-    static Node* MergeSort(Node* first);
-    static Node* Merge(Node* left, Node* right);
+    static Node* MergeSort(Node* first, RosterStat stat);
+    static Node* Merge(Node* left, Node* right, RosterStat stat);
 
 public:
     RosterList();
@@ -37,7 +37,7 @@ public:
     bool RemovePlayer(int jerseyNumber);
     bool UpdatePlayerStats(int jerseyNumber, int points, int rebounds, int assists);
     void Display(std::ostream& output) const;
-    void SortByPoints();
+    void SortByStat(RosterStat stat);
     void Clear();
 };
 

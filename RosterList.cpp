@@ -13,6 +13,7 @@ std::size_t RosterList::GetSize() const {
     return size;
 }
 
+// Search by jersey number and return nullptr if the player is absent.
 const Player* RosterList::FindPlayer(int jerseyNumber) const {
     // Linear search follows next pointers. Worst-case time is O(n).
     const Node* current = head;
@@ -25,6 +26,7 @@ const Player* RosterList::FindPlayer(int jerseyNumber) const {
     return nullptr;
 }
 
+// Append a player only if the jersey is free; a duplicate leaves the roster unchanged.
 bool RosterList::AddPlayer(const Player& player) {
     if (FindPlayer(player.GetJerseyNumber()) != nullptr) {
         return false;
@@ -43,6 +45,8 @@ bool RosterList::AddPlayer(const Player& player) {
     return true;
 }
 
+// Unlink the matching node. Removing the first or last player also changes
+// which node the list must remember as its head or tail.
 bool RosterList::RemovePlayer(int jerseyNumber) {
     Node* current = head;
     Node* previous = nullptr;
@@ -67,6 +71,7 @@ bool RosterList::RemovePlayer(int jerseyNumber) {
     return false;
 }
 
+// Find the player by jersey so new totals are applied to the correct record.
 bool RosterList::UpdatePlayerStats(int jerseyNumber, int points,
     int rebounds, int assists) {
     Node* current = head;
@@ -80,6 +85,7 @@ bool RosterList::UpdatePlayerStats(int jerseyNumber, int points,
     return false;
 }
 
+// Print players in their current list order, including after a sort.
 void RosterList::Display(std::ostream& output) const {
     if (head == nullptr) {
         output << "The roster is empty.\n";
@@ -95,19 +101,19 @@ void RosterList::Display(std::ostream& output) const {
     }
 }
 
-void RosterList::SortByPoints() {
-    head = MergeSort(head);
+// Reorder the existing nodes and restore the tail for the next roster addition.
+void RosterList::SortByStat(RosterStat stat) {
+    head = MergeSort(head, stat);
 
-    // Sorting changes the links, so find the new tail before another append.
     tail = head;
     while (tail != nullptr && tail->next != nullptr) {
         tail = tail->next;
     }
 }
 
-// Custom sorting algorithm: merge sort puts higher point totals first.
-// Ties go to the lower jersey number. The sort rearranges the list's links.
-RosterList::Node* RosterList::MergeSort(Node* first) {
+// Custom merge sort: split the list until each half has at most one player.
+// Sort both halves by the same statistic before joining their links.
+RosterList::Node* RosterList::MergeSort(Node* first, RosterStat stat) {
     // Recursion base case: an empty list or one player is already sorted.
     if (first == nullptr || first->next == nullptr) {
         return first;
@@ -123,12 +129,13 @@ RosterList::Node* RosterList::MergeSort(Node* first) {
     slow->next = nullptr;
 
     // Divide, recursively sort both halves, then combine their node links.
-    Node* left = MergeSort(first);
-    Node* right = MergeSort(secondHalf);
-    return Merge(left, right);
+    Node* left = MergeSort(first, stat);
+    Node* right = MergeSort(secondHalf, stat);
+    return Merge(left, right, stat);
 }
 
-RosterList::Node* RosterList::Merge(Node* left, Node* right) {
+// Take the higher selected total first. On a tie, take the lower jersey number.
+RosterList::Node* RosterList::Merge(Node* left, Node* right, RosterStat stat) {
     if (left == nullptr) {
         return right;
     }
@@ -140,10 +147,10 @@ RosterList::Node* RosterList::Merge(Node* left, Node* right) {
     Node* mergedTail = nullptr;
     while (left != nullptr && right != nullptr) {
         Node* selected = nullptr;
-        const int leftPoints = left->player.GetPoints();
-        const int rightPoints = right->player.GetPoints();
-        const bool takeLeft = leftPoints > rightPoints ||
-            (leftPoints == rightPoints && left->player.GetJerseyNumber() <=
+        const int leftTotal = left->player.GetStat(stat);
+        const int rightTotal = right->player.GetStat(stat);
+        const bool takeLeft = leftTotal > rightTotal ||
+            (leftTotal == rightTotal && left->player.GetJerseyNumber() <=
                 right->player.GetJerseyNumber());
 
         if (takeLeft) {
@@ -167,6 +174,7 @@ RosterList::Node* RosterList::Merge(Node* left, Node* right) {
     return mergedHead;
 }
 
+// Release every node owned by the list and leave it ready to use again.
 void RosterList::Clear() {
     while (head != nullptr) {
         Node* oldHead = head;

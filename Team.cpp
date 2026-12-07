@@ -21,11 +21,11 @@ bool Team::AddPlayer(const Player& player) {
     return roster.AddPlayer(player);
 }
 
+// Clear any starting assignment as well, so reusing a jersey cannot assign a new starter.
 bool Team::RemovePlayer(int jerseyNumber) {
     if (!roster.RemovePlayer(jerseyNumber)) {
         return false;
     }
-    // Erase any lineup assignment before a removed jersey can be used again.
     for (auto entry = startingLineup.begin(); entry != startingLineup.end();) {
         if (entry->second == jerseyNumber) {
             entry = startingLineup.erase(entry);
@@ -45,13 +45,14 @@ bool Team::UpdatePlayerStats(int jerseyNumber, int points, int rebounds, int ass
     return roster.UpdatePlayerStats(jerseyNumber, points, rebounds, assists);
 }
 
+// A player can start only at their own position. Replacing a starter keeps both
+// players on the roster; only the starting assignment changes.
 bool Team::SetStarter(const std::string& position, int jerseyNumber) {
     const Player* player = FindPlayer(jerseyNumber);
     if (!Player::IsValidPosition(position) || player == nullptr ||
         player->GetPosition() != position) {
         return false;
     }
-    // Reassigning a position replaces its former starter automatically.
     startingLineup[position] = jerseyNumber;
     return true;
 }
@@ -69,6 +70,7 @@ bool Team::IsStarter(int jerseyNumber) const {
     return false;
 }
 
+// Look up the jersey assigned to a position, then find its player in the roster.
 const Player* Team::GetStarter(const std::string& position) const {
     // Hash-table lookup is average O(1). Finding its player in the list is O(n).
     const auto entry = startingLineup.find(position);
@@ -78,8 +80,9 @@ const Player* Team::GetStarter(const std::string& position) const {
     return roster.FindPlayer(entry->second);
 }
 
-void Team::SortRosterByPoints() {
-    roster.SortByPoints();
+// The list owns the ordering; lineup assignments use jersey numbers and stay valid.
+void Team::SortRoster(RosterStat stat) {
+    roster.SortByStat(stat);
 }
 
 void Team::DisplaySummary(std::ostream& output) const {
@@ -98,6 +101,7 @@ void Team::DisplayRoster(std::ostream& output) const {
     output << "Players not assigned to the starting lineup are on the bench.\n";
 }
 
+// Show one player and whether they start; return false for an unknown jersey.
 bool Team::DisplayPlayer(int jerseyNumber, std::ostream& output) const {
     const Player* player = FindPlayer(jerseyNumber);
     if (player == nullptr) {

@@ -14,7 +14,8 @@ private:
     Coach coach;
     RosterList roster;
 
-    // Map ADT: a position key identifies a starter by unique jersey number.
+    // Standard library hash table: look up a starter by position.
+    // RosterList is the separate ADT implemented from scratch.
     std::unordered_map<std::string, int> startingLineup;
 
 public:
@@ -30,7 +31,7 @@ public:
     bool ClearStarter(const std::string& position);
     bool IsStarter(int jerseyNumber) const;
     const Player* GetStarter(const std::string& position) const;
-    void SortRosterByPoints();
+    void SortRoster(RosterStat stat);
     void DisplaySummary(std::ostream& output) const;
     void DisplayRoster(std::ostream& output) const;
     bool DisplayPlayer(int jerseyNumber, std::ostream& output) const;

@@ -1,0 +1,754 @@
+===== 01_roster_and_sort.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: Roster sorted by points, highest first.
+
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 3
+
+Roster
+#3 | Jordan Lee | PG | Points: 22 | Rebounds: 4 | Assists: 6
+#15 | Sam Cole | C | Points: 22 | Rebounds: 8 | Assists: 2
+#27 | Alex Reed | PG | Points: 16 | Rebounds: 3 | Assists: 5
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Goodbye.
+
+===== 02_lineup_and_stats.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to start: Alex Reed is now the starting PG. The previous starter moves to the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to start: Jordan Lee is now the starting PG. The previous starter moves to the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to find: #27 | Alex Reed | PG | Points: 16 | Rebounds: 3 | Assists: 5 | Bench
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to update: #3 | Jordan Lee | PG | Points: 22 | Rebounds: 4 | Assists: 6 | Starter
+Enter the replacement totals for this player.
+Points: Rebounds: Assists: Statistics updated. Choose Sort roster to reorder the players.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to find: #3 | Jordan Lee | PG | Points: 30 | Rebounds: 5 | Assists: 9 | Starter
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to remove: Player removed. Any starting assignment was cleared.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to find: #3 | New Player | PG | Points: 0 | Rebounds: 0 | Assists: 0 | Bench
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Goodbye.
+
+===== 03_invalid_input.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Please enter a value instead of leaving it blank.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Enter a whole number from 0 to 9.
+Choose an option: 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Roster
+The roster is empty.
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Enter a whole number from 0 to 99.
+Jersey number (0-99): Player name: Please enter a value instead of leaving it blank.
+Player name: Position (PG, SG, SF, PF, C): Please choose PG, SG, SF, PF, or C.
+Position (PG, SG, SF, PF, C): Points: Enter a whole number from 0 to 2147483647.
+Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): That jersey number is already on the roster.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to find: No player has that jersey number.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to start: Taylor Kim is now the starting SG. The previous starter moves to the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Position (PG, SG, SF, PF, C): Starting assignment cleared. The player stays on the roster.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Position (PG, SG, SF, PF, C): That position has no starter assigned.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number to remove: No player has that jersey number.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Goodbye.
+
+===== 04_input_ends.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: 
+Input ended. Program closed.
+
+===== 05_sort_all_stats.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: Roster sorted by points, highest first.
+
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 3
+
+Roster
+#18 | Drew Park | SF | Points: 30 | Rebounds: 11 | Assists: 2
+#40 | Casey Lane | C | Points: 30 | Rebounds: 4 | Assists: 9
+#7 | Morgan West | PG | Points: 12 | Rebounds: 11 | Assists: 9
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: Roster sorted by rebounds, highest first.
+
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 3
+
+Roster
+#7 | Morgan West | PG | Points: 12 | Rebounds: 11 | Assists: 9
+#18 | Drew Park | SF | Points: 30 | Rebounds: 11 | Assists: 2
+#40 | Casey Lane | C | Points: 30 | Rebounds: 4 | Assists: 9
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: Roster sorted by assists, highest first.
+
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 3
+
+Roster
+#7 | Morgan West | PG | Points: 12 | Rebounds: 11 | Assists: 9
+#40 | Casey Lane | C | Points: 30 | Rebounds: 4 | Assists: 9
+#18 | Drew Park | SF | Points: 30 | Rebounds: 11 | Assists: 2
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Goodbye.
+
+===== 06_sort_menu.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Jersey number (0-99): Player name: Position (PG, SG, SF, PF, C): Points: Rebounds: Assists: Player added.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: Enter a whole number from 0 to 3.
+Choose a statistic: Enter a whole number from 0 to 3.
+Choose a statistic: 
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 3
+
+Roster
+#40 | Casey Lane | C | Points: 30 | Rebounds: 4 | Assists: 9
+#7 | Morgan West | PG | Points: 12 | Rebounds: 11 | Assists: 9
+#18 | Drew Park | SF | Points: 30 | Rebounds: 11 | Assists: 2
+
+Starting lineup
+PG: Unassigned
+SG: Unassigned
+SF: Unassigned
+PF: Unassigned
+C: Unassigned
+Players not assigned to the starting lineup are on the bench.
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: Goodbye.
+
+===== 07_sort_input_ends.txt =====
+Basketball Franchise and Roster Manager
+Data is kept for this run only.
+
+Create your team.
+Team city: Team name: Coach name: Coaching role (for example, Head Coach): 
+Team: Denver Peaks
+Coach: Jamie Cole | Role: Head Coach
+Players: 0
+
+Basketball Roster Menu
+1. Add a player
+2. Display team and roster
+3. Search for a player
+4. Update player statistics
+5. Remove a player
+6. Assign a starter
+7. Clear a starting position
+8. Display the starting lineup
+9. Sort roster (points, rebounds, or assists)
+0. Exit
+Choose an option: 
+Sort roster by:
+1. points
+2. rebounds
+3. assists
+0. Back to main menu
+Choose a statistic: 
+Input ended. Program closed.
+
